@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>C# on SNOyowie</title>
+		<link>http://localhost:1313/tags/c%23/</link>
+		<description>Recent content in C# on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 21 Apr 2018 11:00:14 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/c%23/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Ontoserver and FHIR authentication with C#</title>
+				<link>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</link>
+				<pubDate>Sat, 21 Apr 2018 11:00:14 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Exploring FHIR value set expansion in .Net</title>
+				<link>http://localhost:1313/2018/03/exploring-fhir-value-set-expansion-in-net/</link>
+				<pubDate>Tue, 20 Mar 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/2018/03/exploring-fhir-value-set-expansion-in-net/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,520 @@
+
+
+
+
+
+
+<!doctype html>
+<html
+  lang="en-au"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="light"
+  data-auto-appearance="true"
+><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  
+  <title>Ontoserver and FHIR authentication with C# &middot; SNOyowie</title>
+    <meta name="title" content="Ontoserver and FHIR authentication with C# &middot; SNOyowie" />
+  
+  
+  
+  
+  
+  <script
+    type="text/javascript"
+    src="http://localhost:1313/js/appearance.min.8a082f81b27f3cb2ee528df0b0bdc39787034cf2cc34d4669fbc9977c929023c.js"
+    integrity="sha256-iggvgbJ/PLLuUo3wsL3Dl4cDTPLMNNRmn7yZd8kpAjw="
+  ></script>
+  
+  
+  
+  
+  
+  
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="http://localhost:1313/css/main.bundle.min.8a4c8f35e41ce0a9eaaf9d6a8077492d4c94f3598bdca18bdf28bf5cf2394803.css"
+    integrity="sha256-ikyPNeQc4Knqr51qgHdJLUyU81mL3KGL3yi/XPI5SAM="
+  />
+  
+  
+  
+    
+    
+  
+  
+  
+  
+    
+    <script
+      defer
+      type="text/javascript"
+      id="script-bundle"
+      src="http://localhost:1313/js/main.bundle.min.08a9220ae61dd334b11a887737885eaf1530f54c827ad77237e0dba74a179ea6.js"
+      integrity="sha256-CKkiCuYd0zSxGoh3N4herxUw9UyCetdyN&#43;Dbp0oXnqY="
+      data-copy=""
+      data-copied=""
+    ></script>
+  
+  
+  <meta
+    name="description"
+    content="
+      
+        
+      
+    "
+  />
+  
+  
+  
+  
+    <link rel="canonical" href="http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/" />
+  
+  
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  
+  
+  
+  
+  
+  
+  
+  
+  <meta property="og:url" content="http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/">
+	<meta property="og:site_name" content="SNOyowie">
+	<meta property="og:title" content="Ontoserver and FHIR authentication with C#">
+	<meta property="og:locale" content="en_au">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2018-04-21T11:00:14+00:00">
+		<meta property="article:modified_time" content="2018-04-21T11:00:14+00:00">
+		<meta property="article:tag" content="C#">
+		<meta property="article:tag" content="Fhir">
+		<meta property="article:tag" content="Ontoserver">
+
+  
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Ontoserver and FHIR authentication with C#">
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "Posts",
+    "name": "Ontoserver and FHIR authentication with C#",
+    "headline": "Ontoserver and FHIR authentication with C#",
+    
+    
+    "inLanguage": "en-au",
+    "url" : "http:\/\/localhost:1313\/2018\/04\/ontoserver-and-fhir-authentication-with-c\/",
+    "author" : {
+      "@type": "Person",
+      "name": "Matt Cordell"
+    },
+    "copyrightYear": "2018",
+    "dateCreated": "2018-04-21T11:00:14\u002b00:00",
+    "datePublished": "2018-04-21T11:00:14\u002b00:00",
+    
+    "dateModified": "2018-04-21T11:00:14\u002b00:00",
+    
+    "keywords": ["c#","fhir","ontoserver"],
+    
+    "mainEntityOfPage": "true",
+    "wordCount": "267"
+  }
+  </script>
+    
+    <script type="application/ld+json">
+    {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+     {
+       "@type": "ListItem",
+       "item": "http://localhost:1313/",
+       "name": "Snoyowie",
+       "position": 1
+     },
+     {
+       "@type": "ListItem",
+       "item": "http://localhost:1313/posts/",
+       "name": "Posts",
+       "position": 2
+     },
+     {
+       "@type": "ListItem",
+       "item": "http://localhost:1313/categories/uncategorised/",
+       "name": "Uncategorised",
+       "position": 3
+     },
+     {
+       "@type": "ListItem",
+       "name": "Ontoserver and Fhir Authentication With C#",
+       "position": 4
+     }
+   ]
+ }
+  </script>
+
+  
+  
+    <meta name="author" content="Matt Cordell" />
+  
+  
+  
+  
+
+
+
+
+
+
+
+  
+  
+
+  
+  
+</head>
+<body
+    class="m-auto flex h-screen max-w-7xl flex-col bg-neutral px-6 text-lg leading-7 text-neutral-900 dark:bg-neutral-800 dark:text-neutral sm:px-14 md:px-24 lg:px-32"
+  >
+    <div id="the-top" class="absolute flex self-center">
+      <a
+        class="-translate-y-8 rounded-b-lg bg-primary-200 px-3 py-1 text-sm focus:translate-y-0 dark:bg-neutral-600"
+        href="#main-content"
+        ><span class="pe-2 font-bold text-primary-600 dark:text-primary-400">&darr;</span
+        ></a
+      >
+    </div>
+    
+    
+      <header class="py-6 font-semibold text-neutral-900 dark:text-neutral sm:py-10 print:hidden">
+  <nav class="flex items-start justify-between sm:items-center">
+    
+    <div class="flex flex-row items-center">
+      
+  <a
+    class="decoration-primary-500 hover:underline hover:decoration-2 hover:underline-offset-2"
+    rel="me"
+    href="/"
+    >SNOyowie</a
+  >
+
+    </div>
+    
+    
+      <ul class="flex list-none flex-col text-end sm:flex-row">
+        
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/posts/"
+                  title="Posts"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Blog</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/categories/"
+                  title="Categories"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Categories</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/tags/"
+                  title="Tags"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Tags</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                
+                
+              
+            </li>
+          
+            
+              
+          
+        
+      </ul>
+    
+  </nav>
+</header>
+
+    
+    <div class="relative flex grow flex-col">
+      <main id="main-content" class="grow">
+        
+  <article>
+    <header class="max-w-prose">
+      
+      <h1 class="mb-8 mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        Ontoserver and FHIR authentication with C#
+      </h1>
+      
+        <div class="mb-10 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+          
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+    
+  
+
+  
+
+  
+
+  
+    
+  
+
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="2018-04-21 11:00:14 &#43;0000 &#43;0000"></time><span class="px-2 text-primary-500">&middot;</span><span title=""></span>
+    
+
+    
+    
+  </div>
+
+  
+  
+
+
+        </div>
+      
+      
+    </header>
+    <section class="prose mt-0 flex max-w-full flex-col dark:prose-invert lg:flex-row">
+      
+      <div class="min-h-0 min-w-0 max-w-prose grow">
+        <p>Last week during the NCTS Connectathon, I was connecting to the CSIRO&rsquo;s <a href="https://ontoserver.csiro.au/" target="_blank" rel="noreferrer">public Ontoserver</a>. Afterwards, I tried connecting to <a href="https://www.healthterminologies.gov.au/specs/v2/national-services/nts" target="_blank" rel="noreferrer">the NTS</a> and remembered that it requires authentication. The <a href="https://www.healthterminologies.gov.au/specs/v2/national-services/api-security" target="_blank" rel="noreferrer">NCTS documentation</a> along with accompanying postman collection is helpful, so let&rsquo;s see how we can do it in C#. The authentication endpoint for NTS is not the same as the FHIR endpoint. So you&rsquo;ll need to connect with <a href="http://restsharp.org/" target="_blank" rel="noreferrer">RestSharp</a> (or similar).</p>
+\[csharp\]<p>System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12;
+var authClient = new RestClient(&ldquo;<a href="https://api.healthterminologies.gov.au/oauth2/token%22%29;" target="_blank" rel="noreferrer">https://api.healthterminologies.gov.au/oauth2/token");</a>
+var request = new RestRequest(Method.POST);
+request.AddHeader(&ldquo;cache-control&rdquo;, &ldquo;no-cache&rdquo;);
+request.AddHeader(&ldquo;content-type&rdquo;, &ldquo;application/x-www-form-urlencoded&rdquo;);
+request.AddQueryParameter(&ldquo;grant_type&rdquo;, &ldquo;client_credentials&rdquo;);</p>
+<p>// Request Token, via request body
+request.AddQueryParameter(&ldquo;client_id&rdquo;, &ldquo;35e&hellip;f73&rdquo;);
+request.AddQueryParameter(&ldquo;client_secret&rdquo;, &ldquo;cbf&hellip;d9b&rdquo;);</p>
+<p>IRestResponse response = authClient.Execute(request);
+var resp = JsonConvert.DeserializeObject&lt;Dictionary&lt;string, string&raquo;(response.Content);</p>
+<p>access_token = resp</p>
+\["access\_token"\]<p>
+</p>
+\[/csharp\]<p>Note: it&rsquo;s important to set the security protocol. Otherwise, the server will not accept requests.</p>
+<p>Also, I like sending the request token client Id and secret as query parameters, but you can also use a Basic Authentication header:</p>
+\[csharp\]<p>//Request Token, via Basic Auth header
+var authtoken = Convert.ToBase64String(Encoding.UTF8.GetBytes(&ldquo;35e&hellip;f73:cbf&hellip;d9b&rdquo;));
+request.AddHeader(&ldquo;authorization&rdquo;, &ldquo;Basic &quot; + authtoken);
+</p>
+\[/csharp\]<p>So getting the Authorisation Token is probably easy enough if you&rsquo;ve worked with Oauth before, but how do we authenticate our FHIR API calls? There&rsquo;s some advice on Github, <a href="https://github.com/ewoutkramer/fhir-net-api/issues/76" target="_blank" rel="noreferrer">here</a> and <a href="https://github.com/ewoutkramer/fhir-net-api/issues/195" target="_blank" rel="noreferrer">here</a>. You need to add authorisation to the header for each call. The value for the Bearer token, being the access_token acquired above.</p>
+\[csharp\]<p>fhirClient.OnBeforeRequest += (object sender, BeforeRequestEventArgs e) =&gt;
+{
+e.RawRequest.Headers.Add(&ldquo;Authorization&rdquo;, @&ldquo;Bearer eyJ0e-&hellip;-xkcd&rdquo;);
+};</p>
+\[/csharp\]<p>The authentication response also gives you refresh token, I&rsquo;m not sure what to do with that <a href="https://stackoverflow.com/questions/3487991/why-does-oauth-v2-have-both-access-and-refresh-tokens" target="_blank" rel="noreferrer">but don&rsquo;t appear to be alone</a>. Either way, you&rsquo;ll have to monitor the expiry of the access_token and renew as required.</p>
+
+      </div>
+    </section>
+    <footer class="max-w-prose pt-8 print:hidden">
+      
+  <div class="flex">
+    
+    
+    
+    <div class="place-self-center">
+      
+        <div class="text-[0.6rem] uppercase leading-3 text-neutral-500 dark:text-neutral-400">
+          
+        </div>
+        <div class="font-semibold leading-6 text-neutral-800 dark:text-neutral-300">
+          Matt Cordell
+        </div>
+      
+      
+        <div class="text-sm text-neutral-700 dark:text-neutral-400">Terminology specialist with a background in pathology and lab science.</div>
+      
+      <div class="text-2xl sm:text-lg">
+</div>
+    </div>
+  </div>
+
+
+      
+
+      
+  
+    
+    
+    
+    <div class="pt-8">
+      <hr class="border-dotted border-neutral-300 dark:border-neutral-600" />
+      <div class="flex justify-between pt-3">
+        <span>
+          
+            <a class="group flex" href="http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/">
+              <span
+                class="me-2 text-neutral-700 transition-transform group-hover:-translate-x-[2px] group-hover:text-primary-600 dark:text-neutral dark:group-hover:text-primary-400"
+                ><span class="ltr:inline rtl:hidden">&larr;</span
+                ><span class="ltr:hidden rtl:inline">&rarr;</span></span
+              >
+              <span class="flex flex-col">
+                <span
+                  class="mt-[0.1rem] leading-6 group-hover:underline group-hover:decoration-primary-500"
+                  >Constraining SNOMED CT with ECL</span
+                >
+                <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2018-04-08 11:00:19 &#43;0000 &#43;0000"></time>
+                  
+                </span>
+              </span>
+            </a>
+          
+        </span>
+        <span>
+          
+            <a class="group flex text-right" href="http://localhost:1313/2018/05/the-speed-test-illusion/">
+              <span class="flex flex-col">
+                <span
+                  class="mt-[0.1rem] leading-6 group-hover:underline group-hover:decoration-primary-500"
+                  >The speed test illusion</span
+                >
+                <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2018-05-12 11:00:01 &#43;0000 &#43;0000"></time>
+                  
+                </span>
+              </span>
+              <span
+                class="ms-2 text-neutral-700 transition-transform group-hover:-translate-x-[-2px] group-hover:text-primary-600 dark:text-neutral dark:group-hover:text-primary-400"
+                ><span class="ltr:inline rtl:hidden">&rarr;</span
+                ><span class="ltr:hidden rtl:inline">&larr;</span></span
+              >
+            </a>
+          
+        </span>
+      </div>
+    </div>
+  
+
+
+      
+    </footer>
+  </article>
+
+      </main>
+      
+        <div
+          class="pointer-events-none absolute bottom-0 end-0 top-[100vh] w-12"
+          id="to-top"
+          hidden="true"
+        >
+          <a
+            href="#the-top"
+            class="pointer-events-auto sticky top-[calc(100vh-5.5rem)] flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 backdrop-blur hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+            aria-label=""
+            title=""
+          >
+            &uarr;
+          </a>
+        </div>
+      <footer class="py-10 print:hidden">
+  
+  
+  <div class="flex items-center justify-between">
+    <div>
+      
+      
+        <p class="text-sm text-neutral-500 dark:text-neutral-400">
+            &copy;
+            2026
+            Matt Cordell
+        </p>
+      
+      
+      
+        <p class="text-xs text-neutral-500 dark:text-neutral-400">
+          
+          
+          
+        </p>
+      
+    </div>
+    <div class="flex flex-row items-center">
+      
+      
+      
+      
+    </div>
+  </div>
+  
+  
+</footer>
+
+    </div>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Categories on SNOyowie</title>
+		<link>http://localhost:1313/categories/</link>
+		<description>Recent content in Categories on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jun 2024 22:15:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Terminology</title>
+				<link>http://localhost:1313/categories/terminology/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/categories/terminology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Uncategorised</title>
+				<link>http://localhost:1313/categories/uncategorised/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/categories/uncategorised/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ramblings</title>
+				<link>http://localhost:1313/categories/ramblings/</link>
+				<pubDate>Sun, 26 Sep 2021 08:45:00 +0000</pubDate>
+				<guid>http://localhost:1313/categories/ramblings/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ehealth</title>
+				<link>http://localhost:1313/categories/ehealth/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/categories/ehealth/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Programming</title>
+				<link>http://localhost:1313/categories/programming/</link>
+				<pubDate>Tue, 20 Mar 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/categories/programming/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Quality-Assurance</title>
+				<link>http://localhost:1313/categories/quality-assurance/</link>
+				<pubDate>Tue, 13 Dec 2016 12:12:24 +0000</pubDate>
+				<guid>http://localhost:1313/categories/quality-assurance/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Snoyowie</title>
+				<link>http://localhost:1313/categories/snoyowie/</link>
+				<pubDate>Mon, 10 Mar 2014 23:00:27 +0000</pubDate>
+				<guid>http://localhost:1313/categories/snoyowie/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Databases</title>
+				<link>http://localhost:1313/categories/databases/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/categories/databases/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

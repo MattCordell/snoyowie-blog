@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ehealth on SNOyowie</title>
+		<link>http://localhost:1313/categories/ehealth/</link>
+		<description>Recent content in Ehealth on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Apr 2018 11:00:17 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/ehealth/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Concatenating AMT descriptions</title>
+				<link>http://localhost:1313/2018/04/concatenating-amt-descriptions/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/concatenating-amt-descriptions/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Do clinicans really need an(other) app?</title>
+				<link>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</link>
+				<pubDate>Fri, 03 Feb 2017 10:43:11 +0000</pubDate>
+				<guid>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

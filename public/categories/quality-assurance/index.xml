@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Quality-Assurance on SNOyowie</title>
+		<link>http://localhost:1313/categories/quality-assurance/</link>
+		<description>Recent content in Quality-Assurance on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 13 Dec 2016 12:12:24 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/quality-assurance/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A case for not choosing proximal primitives</title>
+				<link>http://localhost:1313/2016/12/a-case-for-not-choosing-proximal-primitives/</link>
+				<pubDate>Tue, 13 Dec 2016 12:12:24 +0000</pubDate>
+				<guid>http://localhost:1313/2016/12/a-case-for-not-choosing-proximal-primitives/</guid>
+				<description>The IHTSDO has a preference to define concepts by &lt;em&gt;&lt;a href=&#34;https://confluence.ihtsdotools.org/display/DOCEG/7.2.12&amp;#43;Closest&amp;#43;Proximal&amp;#43;Primitive&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&gt;Closest proximal primitive (CPP) parent(s)&lt;/a&gt;&lt;/em&gt;. I&amp;rsquo;m yet to be convinced of the benefit of this approach, and prefer stating any obvious parent (regardless of their definition status) along with a set of defining attributes that are independent of whatever parents are chosen. Upon classification some change in parents might be expected, however the defining attributes should be pretty static. This isn&amp;rsquo;t always the case, and when it happens provides an opportunity to assess and address quality issues within the terminology.</description>
+			</item>
+			<item>
+				<title>Why dual reviews can be a waste of time</title>
+				<link>http://localhost:1313/2014/05/why-dual-reviews-can-be-a-waste-of-time/</link>
+				<pubDate>Wed, 28 May 2014 11:22:28 +0000</pubDate>
+				<guid>http://localhost:1313/2014/05/why-dual-reviews-can-be-a-waste-of-time/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

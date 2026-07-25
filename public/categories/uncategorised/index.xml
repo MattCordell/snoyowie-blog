@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Uncategorised on SNOyowie</title>
+		<link>http://localhost:1313/categories/uncategorised/</link>
+		<description>Recent content in Uncategorised on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jun 2024 22:15:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/uncategorised/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Implicit ValueSets in FHIR (And Why I Only Use One Type for SNOMED CT)</title>
+				<link>http://localhost:1313/2024/06/implicit-valuesets-in-fhir-and-why-i-only-use-one-type-for-snomed-ct/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/2024/06/implicit-valuesets-in-fhir-and-why-i-only-use-one-type-for-snomed-ct/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>The speed test illusion</title>
+				<link>http://localhost:1313/2018/05/the-speed-test-illusion/</link>
+				<pubDate>Sat, 12 May 2018 11:00:01 +0000</pubDate>
+				<guid>http://localhost:1313/2018/05/the-speed-test-illusion/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ontoserver and FHIR authentication with C#</title>
+				<link>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</link>
+				<pubDate>Sat, 21 Apr 2018 11:00:14 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Concatenating AMT descriptions</title>
+				<link>http://localhost:1313/2018/04/concatenating-amt-descriptions/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/concatenating-amt-descriptions/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Beer is not ethanol</title>
+				<link>http://localhost:1313/2018/04/beer-is-not-ethanol/</link>
+				<pubDate>Tue, 03 Apr 2018 11:00:45 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/beer-is-not-ethanol/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Do clinicans really need an(other) app?</title>
+				<link>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</link>
+				<pubDate>Fri, 03 Feb 2017 10:43:11 +0000</pubDate>
+				<guid>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Version control gone wrong</title>
+				<link>http://localhost:1313/2017/01/version-control-gone-wrong/</link>
+				<pubDate>Tue, 31 Jan 2017 12:17:03 +0000</pubDate>
+				<guid>http://localhost:1313/2017/01/version-control-gone-wrong/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

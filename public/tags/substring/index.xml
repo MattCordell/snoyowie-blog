@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Substring on SNOyowie</title>
+		<link>http://localhost:1313/tags/substring/</link>
+		<description>Recent content in Substring on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Thu, 07 Feb 2013 11:48:58 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/substring/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>mySQL SUBSTRING() vs POSITION() performance</title>
+				<link>http://localhost:1313/2013/02/mysql-substring-vs-position-performance/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/2013/02/mysql-substring-vs-position-performance/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

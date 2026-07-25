@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+    
+      <url>
+            <loc>http://localhost:1313/pages/</loc>
+            <lastmod>2026-01-07T08:02:35+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/</loc>
+            <lastmod>2026-01-07T08:02:35+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/</loc>
+            <lastmod>2026-01-07T08:02:35+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2024/06/implicit-valuesets-in-fhir-and-why-i-only-use-one-type-for-snomed-ct/</loc>
+            <lastmod>2024-06-22T22:15:00+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/posts/</loc>
+            <lastmod>2024-06-22T22:15:00+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2021/09/when-a-concept-triggers-a-90s-flashback/</loc>
+            <lastmod>2021-09-26T08:45:00+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2018/05/the-speed-test-illusion/</loc>
+            <lastmod>2018-05-12T11:00:01+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</loc>
+            <lastmod>2018-04-21T11:00:14+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/</loc>
+            <lastmod>2018-04-08T11:00:19+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2018/04/concatenating-amt-descriptions/</loc>
+            <lastmod>2018-04-06T11:00:17+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2018/04/beer-is-not-ethanol/</loc>
+            <lastmod>2018-04-03T11:00:45+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2018/03/exploring-fhir-value-set-expansion-in-net/</loc>
+            <lastmod>2018-03-20T11:00:19+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</loc>
+            <lastmod>2017-02-03T10:43:11+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2017/01/version-control-gone-wrong/</loc>
+            <lastmod>2017-01-31T12:17:03+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2016/12/a-case-for-not-choosing-proximal-primitives/</loc>
+            <lastmod>2016-12-13T12:12:24+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/about-page/</loc>
+            <lastmod>2016-12-13T12:05:33+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2015/04/defined-melons/</loc>
+            <lastmod>2015-04-29T01:50:18+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2015/02/amt-2-box-model/</loc>
+            <lastmod>2015-02-28T11:39:59+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2014/05/why-dual-reviews-can-be-a-waste-of-time/</loc>
+            <lastmod>2014-05-28T11:22:28+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2014/04/a-camel-is-a-mammal/</loc>
+            <lastmod>2014-04-07T10:36:07+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2014/04/linkedin-endorsements-are-shallow/</loc>
+            <lastmod>2014-04-03T21:00:13+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2014/03/future-snoyowie-browser-development/</loc>
+            <lastmod>2014-03-10T23:00:27+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2014/02/today-i-learnt-python-kind-of/</loc>
+            <lastmod>2014-02-01T03:27:37+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2014/01/image-url-thats-not-a-string-annotation-reference-sets/</loc>
+            <lastmod>2014-01-07T12:29:19+00:00</lastmod>
+          </url>
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2013/07/mutton-dressedcoded-as-lamb/</loc>
+            <lastmod>2013-07-16T10:44:02+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2013/02/mysql-substring-vs-position-performance/</loc>
+            <lastmod>2013-02-07T11:48:58+00:00</lastmod>
+          </url>
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+  
+    
+      <url>
+            <loc>http://localhost:1313/2013/01/refsets-for-exchange-vs-interface/</loc>
+            <lastmod>2013-01-13T10:23:17+00:00</lastmod>
+          </url>
+    
+  
+</urlset>

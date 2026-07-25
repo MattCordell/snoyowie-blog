@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Fhir on SNOyowie</title>
+		<link>http://localhost:1313/tags/fhir/</link>
+		<description>Recent content in Fhir on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jun 2024 22:15:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/fhir/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Implicit ValueSets in FHIR (And Why I Only Use One Type for SNOMED CT)</title>
+				<link>http://localhost:1313/2024/06/implicit-valuesets-in-fhir-and-why-i-only-use-one-type-for-snomed-ct/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/2024/06/implicit-valuesets-in-fhir-and-why-i-only-use-one-type-for-snomed-ct/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ontoserver and FHIR authentication with C#</title>
+				<link>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</link>
+				<pubDate>Sat, 21 Apr 2018 11:00:14 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Constraining SNOMED CT with ECL</title>
+				<link>http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/</link>
+				<pubDate>Sun, 08 Apr 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/</guid>
+				<description>An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…</description>
+			</item>
+			<item>
+				<title>Exploring FHIR value set expansion in .Net</title>
+				<link>http://localhost:1313/2018/03/exploring-fhir-value-set-expansion-in-net/</link>
+				<pubDate>Tue, 20 Mar 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/2018/03/exploring-fhir-value-set-expansion-in-net/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

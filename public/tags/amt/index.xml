@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Amt on SNOyowie</title>
+		<link>http://localhost:1313/tags/amt/</link>
+		<description>Recent content in Amt on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 06 Apr 2018 11:00:17 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/amt/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Concatenating AMT descriptions</title>
+				<link>http://localhost:1313/2018/04/concatenating-amt-descriptions/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/concatenating-amt-descriptions/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AMT &#34;2 Box&#34; Model</title>
+				<link>http://localhost:1313/2015/02/amt-2-box-model/</link>
+				<pubDate>Sat, 28 Feb 2015 11:39:59 +0000</pubDate>
+				<guid>http://localhost:1313/2015/02/amt-2-box-model/</guid>
+				<description>One of the things that frequently talked about in AMT (both V2 and V3) has been the &amp;ldquo;7 boxes&amp;rdquo;. From my experience when the AMT model is being discussed, it&amp;rsquo;s always presented as a single monolithic thing, specifically as per this image below (original available &lt;a href=&#34;https://www.nehta.gov.au/implementation-resources/ehealth-foundations/EP-1874-2014/NEHTA-1873-2014&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&gt;here&lt;/a&gt;). However, I feel like this unnecessarily complicates things, or at least intimidates newcomers.</description>
+			</item>
+	</channel>
+</rss>

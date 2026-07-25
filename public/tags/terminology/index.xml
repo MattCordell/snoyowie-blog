@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Terminology on SNOyowie</title>
+		<link>http://localhost:1313/tags/terminology/</link>
+		<description>Recent content in Terminology on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 08 Apr 2018 11:00:19 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/terminology/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Constraining SNOMED CT with ECL</title>
+				<link>http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/</link>
+				<pubDate>Sun, 08 Apr 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/</guid>
+				<description>An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…</description>
+			</item>
+			<item>
+				<title>Concatenating AMT descriptions</title>
+				<link>http://localhost:1313/2018/04/concatenating-amt-descriptions/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/2018/04/concatenating-amt-descriptions/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>A case for not choosing proximal primitives</title>
+				<link>http://localhost:1313/2016/12/a-case-for-not-choosing-proximal-primitives/</link>
+				<pubDate>Tue, 13 Dec 2016 12:12:24 +0000</pubDate>
+				<guid>http://localhost:1313/2016/12/a-case-for-not-choosing-proximal-primitives/</guid>
+				<description>The IHTSDO has a preference to define concepts by &lt;em&gt;&lt;a href=&#34;https://confluence.ihtsdotools.org/display/DOCEG/7.2.12&amp;#43;Closest&amp;#43;Proximal&amp;#43;Primitive&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&gt;Closest proximal primitive (CPP) parent(s)&lt;/a&gt;&lt;/em&gt;. I&amp;rsquo;m yet to be convinced of the benefit of this approach, and prefer stating any obvious parent (regardless of their definition status) along with a set of defining attributes that are independent of whatever parents are chosen. Upon classification some change in parents might be expected, however the defining attributes should be pretty static. This isn&amp;rsquo;t always the case, and when it happens provides an opportunity to assess and address quality issues within the terminology.</description>
+			</item>
+			<item>
+				<title>Defined Melons</title>
+				<link>http://localhost:1313/2015/04/defined-melons/</link>
+				<pubDate>Wed, 29 Apr 2015 01:50:18 +0000</pubDate>
+				<guid>http://localhost:1313/2015/04/defined-melons/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>AMT &#34;2 Box&#34; Model</title>
+				<link>http://localhost:1313/2015/02/amt-2-box-model/</link>
+				<pubDate>Sat, 28 Feb 2015 11:39:59 +0000</pubDate>
+				<guid>http://localhost:1313/2015/02/amt-2-box-model/</guid>
+				<description>One of the things that frequently talked about in AMT (both V2 and V3) has been the &amp;ldquo;7 boxes&amp;rdquo;. From my experience when the AMT model is being discussed, it&amp;rsquo;s always presented as a single monolithic thing, specifically as per this image below (original available &lt;a href=&#34;https://www.nehta.gov.au/implementation-resources/ehealth-foundations/EP-1874-2014/NEHTA-1873-2014&#34; target=&#34;_blank&#34; rel=&#34;noreferrer&#34;&gt;here&lt;/a&gt;). However, I feel like this unnecessarily complicates things, or at least intimidates newcomers.</description>
+			</item>
+			<item>
+				<title>Future SNOyowie Browser Development</title>
+				<link>http://localhost:1313/2014/03/future-snoyowie-browser-development/</link>
+				<pubDate>Mon, 10 Mar 2014 23:00:27 +0000</pubDate>
+				<guid>http://localhost:1313/2014/03/future-snoyowie-browser-development/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mutton dressed/coded as Lamb</title>
+				<link>http://localhost:1313/2013/07/mutton-dressedcoded-as-lamb/</link>
+				<pubDate>Tue, 16 Jul 2013 10:44:02 +0000</pubDate>
+				<guid>http://localhost:1313/2013/07/mutton-dressedcoded-as-lamb/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

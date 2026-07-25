@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Pages on SNOyowie</title>
+		<link>http://localhost:1313/pages/</link>
+		<description>Recent content in Pages on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 07 Jan 2026 08:02:35 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/pages/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Things I&#39;ve presented over the years</title>
+				<link>http://localhost:1313/</link>
+				<pubDate>Wed, 07 Jan 2026 08:02:35 +0000</pubDate>
+				<guid>http://localhost:1313/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>About</title>
+				<link>http://localhost:1313/about-page/</link>
+				<pubDate>Tue, 13 Dec 2016 12:05:33 +0000</pubDate>
+				<guid>http://localhost:1313/about-page/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

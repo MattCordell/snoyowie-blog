@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Programming on SNOyowie</title>
+		<link>http://localhost:1313/tags/programming/</link>
+		<description>Recent content in Programming on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 10 Mar 2014 23:00:27 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/programming/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Future SNOyowie Browser Development</title>
+				<link>http://localhost:1313/2014/03/future-snoyowie-browser-development/</link>
+				<pubDate>Mon, 10 Mar 2014 23:00:27 +0000</pubDate>
+				<guid>http://localhost:1313/2014/03/future-snoyowie-browser-development/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Today I learnt Python (kind of)</title>
+				<link>http://localhost:1313/2014/02/today-i-learnt-python-kind-of/</link>
+				<pubDate>Sat, 01 Feb 2014 03:27:37 +0000</pubDate>
+				<guid>http://localhost:1313/2014/02/today-i-learnt-python-kind-of/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

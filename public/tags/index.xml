@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tags on SNOyowie</title>
+		<link>http://localhost:1313/tags/</link>
+		<description>Recent content in Tags on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 22 Jun 2024 22:15:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Fhir</title>
+				<link>http://localhost:1313/tags/fhir/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/fhir/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Refsets</title>
+				<link>http://localhost:1313/tags/refsets/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/refsets/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Snomed-Ct</title>
+				<link>http://localhost:1313/tags/snomed-ct/</link>
+				<pubDate>Sat, 22 Jun 2024 22:15:00 +0000</pubDate>
+				<guid>http://localhost:1313/tags/snomed-ct/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Rant</title>
+				<link>http://localhost:1313/tags/rant/</link>
+				<pubDate>Sat, 12 May 2018 11:00:01 +0000</pubDate>
+				<guid>http://localhost:1313/tags/rant/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>C#</title>
+				<link>http://localhost:1313/tags/c%23/</link>
+				<pubDate>Sat, 21 Apr 2018 11:00:14 +0000</pubDate>
+				<guid>http://localhost:1313/tags/c%23/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ontoserver</title>
+				<link>http://localhost:1313/tags/ontoserver/</link>
+				<pubDate>Sat, 21 Apr 2018 11:00:14 +0000</pubDate>
+				<guid>http://localhost:1313/tags/ontoserver/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ecl</title>
+				<link>http://localhost:1313/tags/ecl/</link>
+				<pubDate>Sun, 08 Apr 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/tags/ecl/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Implementation</title>
+				<link>http://localhost:1313/tags/implementation/</link>
+				<pubDate>Sun, 08 Apr 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/tags/implementation/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Terminology</title>
+				<link>http://localhost:1313/tags/terminology/</link>
+				<pubDate>Sun, 08 Apr 2018 11:00:19 +0000</pubDate>
+				<guid>http://localhost:1313/tags/terminology/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Amt</title>
+				<link>http://localhost:1313/tags/amt/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/tags/amt/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Language</title>
+				<link>http://localhost:1313/tags/language/</link>
+				<pubDate>Fri, 06 Apr 2018 11:00:17 +0000</pubDate>
+				<guid>http://localhost:1313/tags/language/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Substance</title>
+				<link>http://localhost:1313/tags/substance/</link>
+				<pubDate>Tue, 03 Apr 2018 11:00:45 +0000</pubDate>
+				<guid>http://localhost:1313/tags/substance/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Apps</title>
+				<link>http://localhost:1313/tags/apps/</link>
+				<pubDate>Fri, 03 Feb 2017 10:43:11 +0000</pubDate>
+				<guid>http://localhost:1313/tags/apps/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mobile</title>
+				<link>http://localhost:1313/tags/mobile/</link>
+				<pubDate>Fri, 03 Feb 2017 10:43:11 +0000</pubDate>
+				<guid>http://localhost:1313/tags/mobile/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Qa</title>
+				<link>http://localhost:1313/tags/qa/</link>
+				<pubDate>Tue, 13 Dec 2016 12:12:24 +0000</pubDate>
+				<guid>http://localhost:1313/tags/qa/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Description-Logic</title>
+				<link>http://localhost:1313/tags/description-logic/</link>
+				<pubDate>Wed, 29 Apr 2015 01:50:18 +0000</pubDate>
+				<guid>http://localhost:1313/tags/description-logic/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Gci</title>
+				<link>http://localhost:1313/tags/gci/</link>
+				<pubDate>Wed, 29 Apr 2015 01:50:18 +0000</pubDate>
+				<guid>http://localhost:1313/tags/gci/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Testing</title>
+				<link>http://localhost:1313/tags/testing/</link>
+				<pubDate>Wed, 28 May 2014 11:22:28 +0000</pubDate>
+				<guid>http://localhost:1313/tags/testing/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linkedin</title>
+				<link>http://localhost:1313/tags/linkedin/</link>
+				<pubDate>Thu, 03 Apr 2014 21:00:13 +0000</pubDate>
+				<guid>http://localhost:1313/tags/linkedin/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Networking</title>
+				<link>http://localhost:1313/tags/networking/</link>
+				<pubDate>Thu, 03 Apr 2014 21:00:13 +0000</pubDate>
+				<guid>http://localhost:1313/tags/networking/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Browser</title>
+				<link>http://localhost:1313/tags/browser/</link>
+				<pubDate>Mon, 10 Mar 2014 23:00:27 +0000</pubDate>
+				<guid>http://localhost:1313/tags/browser/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Programming</title>
+				<link>http://localhost:1313/tags/programming/</link>
+				<pubDate>Mon, 10 Mar 2014 23:00:27 +0000</pubDate>
+				<guid>http://localhost:1313/tags/programming/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Rf2</title>
+				<link>http://localhost:1313/tags/rf2/</link>
+				<pubDate>Mon, 10 Mar 2014 23:00:27 +0000</pubDate>
+				<guid>http://localhost:1313/tags/rf2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python</title>
+				<link>http://localhost:1313/tags/python/</link>
+				<pubDate>Sat, 01 Feb 2014 03:27:37 +0000</pubDate>
+				<guid>http://localhost:1313/tags/python/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Scripting</title>
+				<link>http://localhost:1313/tags/scripting/</link>
+				<pubDate>Sat, 01 Feb 2014 03:27:37 +0000</pubDate>
+				<guid>http://localhost:1313/tags/scripting/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Translation</title>
+				<link>http://localhost:1313/tags/translation/</link>
+				<pubDate>Tue, 16 Jul 2013 10:44:02 +0000</pubDate>
+				<guid>http://localhost:1313/tags/translation/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Location</title>
+				<link>http://localhost:1313/tags/location/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/location/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Mysql</title>
+				<link>http://localhost:1313/tags/mysql/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/mysql/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Optimising</title>
+				<link>http://localhost:1313/tags/optimising/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/optimising/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Performance</title>
+				<link>http://localhost:1313/tags/performance/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/performance/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Position</title>
+				<link>http://localhost:1313/tags/position/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/position/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Speed</title>
+				<link>http://localhost:1313/tags/speed/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/speed/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Substring</title>
+				<link>http://localhost:1313/tags/substring/</link>
+				<pubDate>Thu, 07 Feb 2013 11:48:58 +0000</pubDate>
+				<guid>http://localhost:1313/tags/substring/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Exchange</title>
+				<link>http://localhost:1313/tags/exchange/</link>
+				<pubDate>Sun, 13 Jan 2013 10:23:17 +0000</pubDate>
+				<guid>http://localhost:1313/tags/exchange/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Interface</title>
+				<link>http://localhost:1313/tags/interface/</link>
+				<pubDate>Sun, 13 Jan 2013 10:23:17 +0000</pubDate>
+				<guid>http://localhost:1313/tags/interface/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

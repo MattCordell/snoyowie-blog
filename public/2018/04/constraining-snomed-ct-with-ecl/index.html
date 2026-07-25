@@ -1,0 +1,517 @@
+
+
+
+
+
+
+<!doctype html>
+<html
+  lang="en-au"
+  dir="ltr"
+  class="scroll-smooth"
+  data-default-appearance="light"
+  data-auto-appearance="true"
+><head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  
+  <title>Constraining SNOMED CT with ECL &middot; SNOyowie</title>
+    <meta name="title" content="Constraining SNOMED CT with ECL &middot; SNOyowie" />
+  
+  
+  
+  
+  
+  <script
+    type="text/javascript"
+    src="http://localhost:1313/js/appearance.min.8a082f81b27f3cb2ee528df0b0bdc39787034cf2cc34d4669fbc9977c929023c.js"
+    integrity="sha256-iggvgbJ/PLLuUo3wsL3Dl4cDTPLMNNRmn7yZd8kpAjw="
+  ></script>
+  
+  
+  
+  
+  
+  
+  
+  
+  <link
+    type="text/css"
+    rel="stylesheet"
+    href="http://localhost:1313/css/main.bundle.min.8a4c8f35e41ce0a9eaaf9d6a8077492d4c94f3598bdca18bdf28bf5cf2394803.css"
+    integrity="sha256-ikyPNeQc4Knqr51qgHdJLUyU81mL3KGL3yi/XPI5SAM="
+  />
+  
+  
+  
+    
+    
+  
+  
+  
+  
+    
+    <script
+      defer
+      type="text/javascript"
+      id="script-bundle"
+      src="http://localhost:1313/js/main.bundle.min.08a9220ae61dd334b11a887737885eaf1530f54c827ad77237e0dba74a179ea6.js"
+      integrity="sha256-CKkiCuYd0zSxGoh3N4herxUw9UyCetdyN&#43;Dbp0oXnqY="
+      data-copy=""
+      data-copied=""
+    ></script>
+  
+  
+  <meta
+    name="description"
+    content="
+      
+        An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…
+      
+    "
+  />
+  
+  
+  
+  
+    <link rel="canonical" href="http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/" />
+  
+  
+  
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  
+  
+  
+  
+  
+  
+  
+  
+  <meta property="og:url" content="http://localhost:1313/2018/04/constraining-snomed-ct-with-ecl/">
+	<meta property="og:site_name" content="SNOyowie">
+	<meta property="og:title" content="Constraining SNOMED CT with ECL">
+	<meta property="og:description" content="An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…">
+	<meta property="og:locale" content="en_au">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2018-04-08T11:00:19+00:00">
+		<meta property="article:modified_time" content="2018-04-08T11:00:19+00:00">
+		<meta property="article:tag" content="Ecl">
+		<meta property="article:tag" content="Fhir">
+		<meta property="article:tag" content="Implementation">
+		<meta property="article:tag" content="Ontoserver">
+		<meta property="article:tag" content="Snomed-Ct">
+		<meta property="article:tag" content="Terminology">
+
+  
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Constraining SNOMED CT with ECL">
+	<meta name="twitter:description" content="An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…">
+
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "articleSection": "Posts",
+    "name": "Constraining SNOMED CT with ECL",
+    "headline": "Constraining SNOMED CT with ECL",
+    
+    "abstract": "An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…",
+    "inLanguage": "en-au",
+    "url" : "http:\/\/localhost:1313\/2018\/04\/constraining-snomed-ct-with-ecl\/",
+    "author" : {
+      "@type": "Person",
+      "name": "Matt Cordell"
+    },
+    "copyrightYear": "2018",
+    "dateCreated": "2018-04-08T11:00:19\u002b00:00",
+    "datePublished": "2018-04-08T11:00:19\u002b00:00",
+    
+    "dateModified": "2018-04-08T11:00:19\u002b00:00",
+    
+    "keywords": ["ecl","fhir","implementation","ontoserver","snomed-ct","terminology"],
+    
+    "mainEntityOfPage": "true",
+    "wordCount": "488"
+  }
+  </script>
+    
+    <script type="application/ld+json">
+    {
+   "@context": "https://schema.org",
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+     {
+       "@type": "ListItem",
+       "item": "http://localhost:1313/",
+       "name": "Snoyowie",
+       "position": 1
+     },
+     {
+       "@type": "ListItem",
+       "item": "http://localhost:1313/posts/",
+       "name": "Posts",
+       "position": 2
+     },
+     {
+       "@type": "ListItem",
+       "item": "http://localhost:1313/categories/terminology/",
+       "name": "Terminology",
+       "position": 3
+     },
+     {
+       "@type": "ListItem",
+       "name": "Constraining Snomed Ct With Ecl",
+       "position": 4
+     }
+   ]
+ }
+  </script>
+
+  
+  
+    <meta name="author" content="Matt Cordell" />
+  
+  
+  
+  
+
+
+
+
+
+
+
+  
+  
+
+  
+  
+</head>
+<body
+    class="m-auto flex h-screen max-w-7xl flex-col bg-neutral px-6 text-lg leading-7 text-neutral-900 dark:bg-neutral-800 dark:text-neutral sm:px-14 md:px-24 lg:px-32"
+  >
+    <div id="the-top" class="absolute flex self-center">
+      <a
+        class="-translate-y-8 rounded-b-lg bg-primary-200 px-3 py-1 text-sm focus:translate-y-0 dark:bg-neutral-600"
+        href="#main-content"
+        ><span class="pe-2 font-bold text-primary-600 dark:text-primary-400">&darr;</span
+        ></a
+      >
+    </div>
+    
+    
+      <header class="py-6 font-semibold text-neutral-900 dark:text-neutral sm:py-10 print:hidden">
+  <nav class="flex items-start justify-between sm:items-center">
+    
+    <div class="flex flex-row items-center">
+      
+  <a
+    class="decoration-primary-500 hover:underline hover:decoration-2 hover:underline-offset-2"
+    rel="me"
+    href="/"
+    >SNOyowie</a
+  >
+
+    </div>
+    
+    
+      <ul class="flex list-none flex-col text-end sm:flex-row">
+        
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/posts/"
+                  title="Posts"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Blog</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/categories/"
+                  title="Categories"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Categories</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/tags/"
+                  title="Tags"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Tags</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                
+                
+              
+            </li>
+          
+            
+              
+          
+        
+      </ul>
+    
+  </nav>
+</header>
+
+    
+    <div class="relative flex grow flex-col">
+      <main id="main-content" class="grow">
+        
+  <article>
+    <header class="max-w-prose">
+      
+      <h1 class="mb-8 mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        Constraining SNOMED CT with ECL
+      </h1>
+      
+        <div class="mb-10 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
+          
+
+
+
+
+
+  
+  
+
+
+
+  
+
+  
+  
+    
+  
+
+  
+
+  
+
+  
+    
+  
+
+  
+
+
+  <div class="flex flex-row flex-wrap items-center">
+    
+    
+      <time datetime="2018-04-08 11:00:19 &#43;0000 &#43;0000"></time><span class="px-2 text-primary-500">&middot;</span><span title=""></span>
+    
+
+    
+    
+  </div>
+
+  
+  
+
+
+        </div>
+      
+      
+    </header>
+    <section class="prose mt-0 flex max-w-full flex-col dark:prose-invert lg:flex-row">
+      
+      <div class="min-h-0 min-w-0 max-w-prose grow">
+        <p>An off the shelf terminology solution can save developers a lot of time. However, depending on the feature set offered, you can lose a lot of the capabilities provided by SNOMED CT. Especially so with a FHIR server, whose standardised API supports text searching and subsumption, but little else in the way of queries leveraging the terminology concept model. Until ECL…</p>
+<p>During last years SNOMED CT expo I tweeted that <a href="https://confluence.ihtsdotools.org/display/DOCECL" target="_blank" rel="noreferrer">ECL</a> is <a href="https://twitter.com/Matt_Cordell/status/921307987356024832" target="_blank" rel="noreferrer">going to be a game changer</a> for SNOMED CT. In my opinion, the two main implementation use cases for ECL are:</p>
+<ul>
+<li>Defining implicit value sets;</li>
+<li>A dedicated query language for secondary analysis of health records.</li>
+</ul>
+<p>Ontoserver allows implementers to define implicit value sets for use at runtime, which is especially useful for constraining search fields. Of course, you can use any reference sets that might be available (depending on which edition you&rsquo;re using) and most often these bundled refsets are probably adequate. But sometimes you might want a more precise constraint. Or you simply don&rsquo;t want to be dependent on the refsets.</p>
+<p>Let&rsquo;s say we have two fields, &ldquo;Presenting problem&rdquo; and &ldquo;Diagnosis&rdquo;.</p>
+<p>The most straightforward approach is to constrain both fields just to use concepts from the clinical finding hierarchy. But where&rsquo;s the fun in that?</p>
+<p>Let&rsquo;s say we want the diagnosis field constrained to things somehow relevant to the presenting problem. For now, I&rsquo;m going to say that a shared <em>finding site</em> will determine the &ldquo;relevance&rdquo;.</p>
+<p>So let&rsquo;s say <a href="http://ontoserver.csiro.au/shrimp/?concept=125597008&amp;system=http://snomed.info/sct&amp;versionId=http://snomed.info/sct/32506021000036107/version/20180430" target="_blank" rel="noreferrer"><em>Injury of forearm</em></a> is entered as the presenting problem. We can determine all the specific body structure candidates that may have been injured using a query such as:</p>
+<pre tabindex="0"><code>&lt;&lt; (125597008 | Injury of forearm | . 363698007 |Finding site|)
+</code></pre><p>The diagnosis field can then be constrained to just the Clinical finding for these structures.</p>
+<p><a href="http://ontoserver.csiro.au/shrimp/ecl.html?q=%3C%3C%20404684003%20%7c%20Clinical%20finding%20%7c%20:%20363698007%20%7cFinding%20site%7c%20=%20%3C%3C%20%28125597008%20%7c%20Injury%20of%20forearm%20%7c%20.%20363698007%20%7cFinding%20site%7c%29" target="_blank" rel="noreferrer">&laquo; 404684003 | Clinical finding | : 363698007 |Finding site| =</a> <a href="http://ontoserver.csiro.au/shrimp/ecl.html?q=%3C%3C%20404684003%20%7c%20Clinical%20finding%20%7c%20:%20363698007%20%7cFinding%20site%7c%20=%20%3C%3C%20%28125597008%20%7c%20Injury%20of%20forearm%20%7c%20.%20363698007%20%7cFinding%20site%7c%29" target="_blank" rel="noreferrer">&laquo; (125597008 | Injury of forearm | . 363698007 |Finding site|)</a></p>
+<p>Now the Diagnosis field is limited to around 500 concepts, compared to over 100 thousand with the entire Clinical finding hierarchy. Over half the results were already subtypes of <em>Injury of forearm;</em> so the nested expression might seem a bit overboard. However, what if the presenting problem was <a href="http://ontoserver.csiro.au/shrimp/?concept=444899003&amp;system=http://snomed.info/sct&amp;versionId=http://snomed.info/sct/32506021000036107/version/20180430" target="_blank" rel="noreferrer"><em>Pain in forearm</em></a>. Constraining the diagnosis to just subtypes is only going to give us <a href="http://ontoserver.csiro.au/shrimp/ecl.html?q=%3C%20444899003%7c%20Pain%20in%20forearm%20%7c" target="_blank" rel="noreferrer">two concepts</a>, neither of which is probably the desired diagnosis. However, using the ECL constraint above:</p>
+<p><a href="http://ontoserver.csiro.au/shrimp/ecl.html?q=%3C%3C%20404684003%20%7c%20Clinical%20finding%20%7c%20:%20363698007%20%7cFinding%20site%7c%20=%20%3C%3C%28444899003%7c%20Pain%20in%20forearm%20%7c%20.%20363698007%20%7cFinding%20site%7c%29" target="_blank" rel="noreferrer">&laquo; 404684003 | Clinical finding | : 363698007 |Finding site| =</a> <a href="http://ontoserver.csiro.au/shrimp/ecl.html?q=%3C%3C%20404684003%20%7c%20Clinical%20finding%20%7c%20:%20363698007%20%7cFinding%20site%7c%20=%20%3C%3C%28444899003%7c%20Pain%20in%20forearm%20%7c%20.%20363698007%20%7cFinding%20site%7c%29" target="_blank" rel="noreferrer">&laquo; (444899003| Pain in forearm | . 363698007 |Finding site|)</a></p>
+<p>We get the same 500 or so concepts!</p>
+<p>So what&rsquo;s the benefit to end users?</p>
+<p>If the diagnosis is &ldquo;fracture of ulna&rdquo;, a basic search for &ldquo;frac of&rdquo; is going to return over 1500 results, with the desired concept 54556006| Fracture of ulna | nowhere to be seen. But using our ECL, &ldquo;fracture of ulna&rdquo; appears in the top 4 results. (You can try the above search constraints out <a href="http://run.plnkr.co/plunks/q5vkph/" target="_blank" rel="noreferrer">here</a>).</p>
+
+      </div>
+    </section>
+    <footer class="max-w-prose pt-8 print:hidden">
+      
+  <div class="flex">
+    
+    
+    
+    <div class="place-self-center">
+      
+        <div class="text-[0.6rem] uppercase leading-3 text-neutral-500 dark:text-neutral-400">
+          
+        </div>
+        <div class="font-semibold leading-6 text-neutral-800 dark:text-neutral-300">
+          Matt Cordell
+        </div>
+      
+      
+        <div class="text-sm text-neutral-700 dark:text-neutral-400">Terminology specialist with a background in pathology and lab science.</div>
+      
+      <div class="text-2xl sm:text-lg">
+</div>
+    </div>
+  </div>
+
+
+      
+
+      
+  
+    
+    
+    
+    <div class="pt-8">
+      <hr class="border-dotted border-neutral-300 dark:border-neutral-600" />
+      <div class="flex justify-between pt-3">
+        <span>
+          
+            <a class="group flex" href="http://localhost:1313/2018/04/concatenating-amt-descriptions/">
+              <span
+                class="me-2 text-neutral-700 transition-transform group-hover:-translate-x-[2px] group-hover:text-primary-600 dark:text-neutral dark:group-hover:text-primary-400"
+                ><span class="ltr:inline rtl:hidden">&larr;</span
+                ><span class="ltr:hidden rtl:inline">&rarr;</span></span
+              >
+              <span class="flex flex-col">
+                <span
+                  class="mt-[0.1rem] leading-6 group-hover:underline group-hover:decoration-primary-500"
+                  >Concatenating AMT descriptions</span
+                >
+                <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2018-04-06 11:00:17 &#43;0000 &#43;0000"></time>
+                  
+                </span>
+              </span>
+            </a>
+          
+        </span>
+        <span>
+          
+            <a class="group flex text-right" href="http://localhost:1313/2018/04/ontoserver-and-fhir-authentication-with-c/">
+              <span class="flex flex-col">
+                <span
+                  class="mt-[0.1rem] leading-6 group-hover:underline group-hover:decoration-primary-500"
+                  >Ontoserver and FHIR authentication with C#</span
+                >
+                <span class="mt-[0.1rem] text-xs text-neutral-500 dark:text-neutral-400">
+                  
+                    <time datetime="2018-04-21 11:00:14 &#43;0000 &#43;0000"></time>
+                  
+                </span>
+              </span>
+              <span
+                class="ms-2 text-neutral-700 transition-transform group-hover:-translate-x-[-2px] group-hover:text-primary-600 dark:text-neutral dark:group-hover:text-primary-400"
+                ><span class="ltr:inline rtl:hidden">&rarr;</span
+                ><span class="ltr:hidden rtl:inline">&larr;</span></span
+              >
+            </a>
+          
+        </span>
+      </div>
+    </div>
+  
+
+
+      
+    </footer>
+  </article>
+
+      </main>
+      
+        <div
+          class="pointer-events-none absolute bottom-0 end-0 top-[100vh] w-12"
+          id="to-top"
+          hidden="true"
+        >
+          <a
+            href="#the-top"
+            class="pointer-events-auto sticky top-[calc(100vh-5.5rem)] flex h-12 w-12 items-center justify-center rounded-full bg-neutral/50 text-xl text-neutral-700 backdrop-blur hover:text-primary-600 dark:bg-neutral-800/50 dark:text-neutral dark:hover:text-primary-400"
+            aria-label=""
+            title=""
+          >
+            &uarr;
+          </a>
+        </div>
+      <footer class="py-10 print:hidden">
+  
+  
+  <div class="flex items-center justify-between">
+    <div>
+      
+      
+        <p class="text-sm text-neutral-500 dark:text-neutral-400">
+            &copy;
+            2026
+            Matt Cordell
+        </p>
+      
+      
+      
+        <p class="text-xs text-neutral-500 dark:text-neutral-400">
+          
+          
+          
+        </p>
+      
+    </div>
+    <div class="flex flex-row items-center">
+      
+      
+      
+      
+    </div>
+  </div>
+  
+  
+</footer>
+
+    </div>
+  </body>
+</html>

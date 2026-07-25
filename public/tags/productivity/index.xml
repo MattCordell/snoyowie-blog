@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Productivity on SNOyowie</title>
+		<link>http://localhost:1313/tags/productivity/</link>
+		<description>Recent content in Productivity on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 03 Jun 2014 11:33:45 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/productivity/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>What do I waste my time on? - A month with Rescue Time</title>
+				<link>http://localhost:1313/</link>
+				<pubDate>Tue, 03 Jun 2014 11:33:45 +0000</pubDate>
+				<guid>http://localhost:1313/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

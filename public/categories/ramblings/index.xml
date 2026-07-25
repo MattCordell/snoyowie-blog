@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Ramblings on SNOyowie</title>
+		<link>http://localhost:1313/categories/ramblings/</link>
+		<description>Recent content in Ramblings on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 26 Sep 2021 08:45:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/categories/ramblings/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>When a Concept Triggers a 90s Flashback</title>
+				<link>http://localhost:1313/2021/09/when-a-concept-triggers-a-90s-flashback/</link>
+				<pubDate>Sun, 26 Sep 2021 08:45:00 +0000</pubDate>
+				<guid>http://localhost:1313/2021/09/when-a-concept-triggers-a-90s-flashback/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Do clinicans really need an(other) app?</title>
+				<link>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</link>
+				<pubDate>Fri, 03 Feb 2017 10:43:11 +0000</pubDate>
+				<guid>http://localhost:1313/2017/02/do-clinicans-really-need-another-app/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Version control gone wrong</title>
+				<link>http://localhost:1313/2017/01/version-control-gone-wrong/</link>
+				<pubDate>Tue, 31 Jan 2017 12:17:03 +0000</pubDate>
+				<guid>http://localhost:1313/2017/01/version-control-gone-wrong/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>LinkedIn Endorsements are Shallow</title>
+				<link>http://localhost:1313/2014/04/linkedin-endorsements-are-shallow/</link>
+				<pubDate>Thu, 03 Apr 2014 21:00:13 +0000</pubDate>
+				<guid>http://localhost:1313/2014/04/linkedin-endorsements-are-shallow/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

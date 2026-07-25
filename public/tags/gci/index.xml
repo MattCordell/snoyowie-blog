@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Gci on SNOyowie</title>
+		<link>http://localhost:1313/tags/gci/</link>
+		<description>Recent content in Gci on SNOyowie</description>
+		<generator>Hugo</generator>
+		<language>en-au</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 29 Apr 2015 01:50:18 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/gci/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Defined Melons</title>
+				<link>http://localhost:1313/2015/04/defined-melons/</link>
+				<pubDate>Wed, 29 Apr 2015 01:50:18 +0000</pubDate>
+				<guid>http://localhost:1313/2015/04/defined-melons/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
