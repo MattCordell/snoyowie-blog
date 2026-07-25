@@ -132,7 +132,7 @@
     "keywords": ["c#","fhir","ontoserver"],
     
     "mainEntityOfPage": "true",
-    "wordCount": "267"
+    "wordCount": "266"
   }
   </script>
     
@@ -186,6 +186,13 @@
   
 
   
+  
+    <style>
+  .max-w-prose {
+    max-width: 60rem !important;
+  }
+</style>
+
   
 </head>
 <body
@@ -350,32 +357,32 @@
       
       <div class="min-h-0 min-w-0 max-w-prose grow">
         <p>Last week during the NCTS Connectathon, I was connecting to the CSIRO&rsquo;s <a href="https://ontoserver.csiro.au/" target="_blank" rel="noreferrer">public Ontoserver</a>. Afterwards, I tried connecting to <a href="https://www.healthterminologies.gov.au/specs/v2/national-services/nts" target="_blank" rel="noreferrer">the NTS</a> and remembered that it requires authentication. The <a href="https://www.healthterminologies.gov.au/specs/v2/national-services/api-security" target="_blank" rel="noreferrer">NCTS documentation</a> along with accompanying postman collection is helpful, so let&rsquo;s see how we can do it in C#. The authentication endpoint for NTS is not the same as the FHIR endpoint. So you&rsquo;ll need to connect with <a href="http://restsharp.org/" target="_blank" rel="noreferrer">RestSharp</a> (or similar).</p>
-\[csharp\]<p>System.Net.ServicePointManager.SecurityProtocol = System.Net.SecurityProtocolType.Tls12;
-var authClient = new RestClient(&ldquo;<a href="https://api.healthterminologies.gov.au/oauth2/token%22%29;" target="_blank" rel="noreferrer">https://api.healthterminologies.gov.au/oauth2/token");</a>
-var request = new RestRequest(Method.POST);
-request.AddHeader(&ldquo;cache-control&rdquo;, &ldquo;no-cache&rdquo;);
-request.AddHeader(&ldquo;content-type&rdquo;, &ldquo;application/x-www-form-urlencoded&rdquo;);
-request.AddQueryParameter(&ldquo;grant_type&rdquo;, &ldquo;client_credentials&rdquo;);</p>
-<p>// Request Token, via request body
-request.AddQueryParameter(&ldquo;client_id&rdquo;, &ldquo;35e&hellip;f73&rdquo;);
-request.AddQueryParameter(&ldquo;client_secret&rdquo;, &ldquo;cbf&hellip;d9b&rdquo;);</p>
-<p>IRestResponse response = authClient.Execute(request);
-var resp = JsonConvert.DeserializeObject&lt;Dictionary&lt;string, string&raquo;(response.Content);</p>
-<p>access_token = resp</p>
-\["access\_token"\]<p>
-</p>
-\[/csharp\]<p>Note: it&rsquo;s important to set the security protocol. Otherwise, the server will not accept requests.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="n">System</span><span class="p">.</span><span class="n">Net</span><span class="p">.</span><span class="n">ServicePointManager</span><span class="p">.</span><span class="n">SecurityProtocol</span> <span class="p">=</span> <span class="n">System</span><span class="p">.</span><span class="n">Net</span><span class="p">.</span><span class="n">SecurityProtocolType</span><span class="p">.</span><span class="n">Tls12</span><span class="p">;</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">authClient</span> <span class="p">=</span> <span class="k">new</span> <span class="n">RestClient</span><span class="p">(</span><span class="s">&#34;https://api.healthterminologies.gov.au/oauth2/token&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">request</span> <span class="p">=</span> <span class="k">new</span> <span class="n">RestRequest</span><span class="p">(</span><span class="n">Method</span><span class="p">.</span><span class="n">POST</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">request</span><span class="p">.</span><span class="n">AddHeader</span><span class="p">(</span><span class="s">&#34;cache-control&#34;</span><span class="p">,</span> <span class="s">&#34;no-cache&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">request</span><span class="p">.</span><span class="n">AddHeader</span><span class="p">(</span><span class="s">&#34;content-type&#34;</span><span class="p">,</span> <span class="s">&#34;application/x-www-form-urlencoded&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">request</span><span class="p">.</span><span class="n">AddQueryParameter</span><span class="p">(</span><span class="s">&#34;grant_type&#34;</span><span class="p">,</span> <span class="s">&#34;client_credentials&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="c1">// Request Token, via request body</span>
+</span></span><span class="line"><span class="cl"><span class="n">request</span><span class="p">.</span><span class="n">AddQueryParameter</span><span class="p">(</span><span class="s">&#34;client_id&#34;</span><span class="p">,</span> <span class="s">&#34;35e...f73&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="n">request</span><span class="p">.</span><span class="n">AddQueryParameter</span><span class="p">(</span><span class="s">&#34;client_secret&#34;</span><span class="p">,</span> <span class="s">&#34;cbf...d9b&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">IRestResponse</span> <span class="n">response</span> <span class="p">=</span> <span class="n">authClient</span><span class="p">.</span><span class="n">Execute</span><span class="p">(</span><span class="n">request</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">resp</span> <span class="p">=</span> <span class="n">JsonConvert</span><span class="p">.</span><span class="n">DeserializeObject</span><span class="p">&lt;</span><span class="n">Dictionary</span><span class="p">&lt;</span><span class="kt">string</span><span class="p">,</span> <span class="kt">string</span><span class="p">&gt;&gt;(</span><span class="n">response</span><span class="p">.</span><span class="n">Content</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl"><span class="n">access_token</span> <span class="p">=</span> <span class="n">resp</span><span class="p">[</span><span class="s">&#34;access_token&#34;</span><span class="p">]</span>
+</span></span></code></pre></div><p>Note: it&rsquo;s important to set the security protocol. Otherwise, the server will not accept requests.</p>
 <p>Also, I like sending the request token client Id and secret as query parameters, but you can also use a Basic Authentication header:</p>
-\[csharp\]<p>//Request Token, via Basic Auth header
-var authtoken = Convert.ToBase64String(Encoding.UTF8.GetBytes(&ldquo;35e&hellip;f73:cbf&hellip;d9b&rdquo;));
-request.AddHeader(&ldquo;authorization&rdquo;, &ldquo;Basic &quot; + authtoken);
-</p>
-\[/csharp\]<p>So getting the Authorisation Token is probably easy enough if you&rsquo;ve worked with Oauth before, but how do we authenticate our FHIR API calls? There&rsquo;s some advice on Github, <a href="https://github.com/ewoutkramer/fhir-net-api/issues/76" target="_blank" rel="noreferrer">here</a> and <a href="https://github.com/ewoutkramer/fhir-net-api/issues/195" target="_blank" rel="noreferrer">here</a>. You need to add authorisation to the header for each call. The value for the Bearer token, being the access_token acquired above.</p>
-\[csharp\]<p>fhirClient.OnBeforeRequest += (object sender, BeforeRequestEventArgs e) =&gt;
-{
-e.RawRequest.Headers.Add(&ldquo;Authorization&rdquo;, @&ldquo;Bearer eyJ0e-&hellip;-xkcd&rdquo;);
-};</p>
-\[/csharp\]<p>The authentication response also gives you refresh token, I&rsquo;m not sure what to do with that <a href="https://stackoverflow.com/questions/3487991/why-does-oauth-v2-have-both-access-and-refresh-tokens" target="_blank" rel="noreferrer">but don&rsquo;t appear to be alone</a>. Either way, you&rsquo;ll have to monitor the expiry of the access_token and renew as required.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="c1">//Request Token, via Basic Auth header</span>
+</span></span><span class="line"><span class="cl"><span class="kt">var</span> <span class="n">authtoken</span> <span class="p">=</span> <span class="n">Convert</span><span class="p">.</span><span class="n">ToBase64String</span><span class="p">(</span><span class="n">Encoding</span><span class="p">.</span><span class="n">UTF8</span><span class="p">.</span><span class="n">GetBytes</span><span class="p">(</span><span class="s">&#34;35e...f73:cbf...d9b&#34;</span><span class="p">));</span>
+</span></span><span class="line"><span class="cl"><span class="n">request</span><span class="p">.</span><span class="n">AddHeader</span><span class="p">(</span><span class="s">&#34;authorization&#34;</span><span class="p">,</span> <span class="s">&#34;Basic &#34;</span> <span class="p">+</span> <span class="n">authtoken</span><span class="p">);</span>
+</span></span></code></pre></div><p>So getting the Authorisation Token is probably easy enough if you&rsquo;ve worked with Oauth before, but how do we authenticate our FHIR API calls? There&rsquo;s some advice on Github, <a href="https://github.com/ewoutkramer/fhir-net-api/issues/76" target="_blank" rel="noreferrer">here</a> and <a href="https://github.com/ewoutkramer/fhir-net-api/issues/195" target="_blank" rel="noreferrer">here</a>. You need to add authorisation to the header for each call. The value for the Bearer token, being the access_token acquired above.</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-csharp" data-lang="csharp"><span class="line"><span class="cl"><span class="n">fhirClient</span><span class="p">.</span><span class="n">OnBeforeRequest</span> <span class="p">+=</span> <span class="p">(</span><span class="kt">object</span> <span class="n">sender</span><span class="p">,</span> <span class="n">BeforeRequestEventArgs</span> <span class="n">e</span><span class="p">)</span> <span class="p">=&gt;</span>
+</span></span><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl"><span class="n">e</span><span class="p">.</span><span class="n">RawRequest</span><span class="p">.</span><span class="n">Headers</span><span class="p">.</span><span class="n">Add</span><span class="p">(</span><span class="s">&#34;Authorization&#34;</span><span class="p">,</span> <span class="s">@&#34;Bearer eyJ0e-...-xkcd&#34;</span><span class="p">);</span>
+</span></span><span class="line"><span class="cl"><span class="p">};</span>
+</span></span></code></pre></div><p>The authentication response also gives you refresh token, I&rsquo;m not sure what to do with that <a href="https://stackoverflow.com/questions/3487991/why-does-oauth-v2-have-both-access-and-refresh-tokens" target="_blank" rel="noreferrer">but don&rsquo;t appear to be alone</a>. Either way, you&rsquo;ll have to monitor the expiry of the access_token and renew as required.</p>
 
       </div>
     </section>
