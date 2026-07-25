@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 07 Jan 2026 08:02:35 +0000</lastBuildDate>
+			<lastBuildDate>Sun, 26 Jul 2026 09:00:47 +1000</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Resume</title>
+				<link>http://localhost:1313/resume/</link>
+				<pubDate>Sun, 26 Jul 2026 09:00:47 +1000</pubDate>
+				<guid>http://localhost:1313/resume/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Things I&#39;ve presented over the years</title>
 				<link>http://localhost:1313/</link>

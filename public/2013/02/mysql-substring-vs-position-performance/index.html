@@ -190,6 +190,13 @@
 
   
   
+    <style>
+  .max-w-prose {
+    max-width: 60rem !important;
+  }
+</style>
+
+  
 </head>
 <body
     class="m-auto flex h-screen max-w-7xl flex-col bg-neutral px-6 text-lg leading-7 text-neutral-900 dark:bg-neutral-800 dark:text-neutral sm:px-14 md:px-24 lg:px-32"
@@ -204,7 +211,7 @@
     </div>
     
     
-      <header class="py-6 font-semibold text-neutral-900 dark:text-neutral sm:py-10 print:hidden">
+      <header class="sticky top-0 z-50 py-6 font-semibold text-neutral-900 dark:text-neutral sm:py-10 print:hidden bg-neutral-50 dark:bg-neutral-800">
   <nav class="flex items-start justify-between sm:items-center">
     
     <div class="flex flex-row items-center">
@@ -260,6 +267,23 @@
             <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
               
                 <a
+                  href="/resume/"
+                  title="Resume"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Resume</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
                   href="/tags/"
                   title="Tags"
                   
@@ -267,6 +291,23 @@
                   ><span
                       class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
                       >Tags</span
+                    >
+                  </a
+                >
+              
+            </li>
+          
+            
+            <li class="group mb-1 sm:mb-0 sm:me-7 sm:last:me-0.5">
+              
+                <a
+                  href="/projects/"
+                  title="Projects"
+                  
+                  
+                  ><span
+                      class="decoration-primary-500 group-hover:underline group-hover:decoration-2 group-hover:underline-offset-2"
+                      >Projects</span
                     >
                   </a
                 >
@@ -447,6 +488,29 @@ where SUBSTRING(textString,1,CHAR_LENGTH(needle)) = needle;
   
 
 
+      
+        
+          <div class="pt-3">
+            <hr class="border-dotted border-neutral-300 dark:border-neutral-600" />
+            <div class="pt-3">
+              <script src="https://giscus.app/client.js"
+        data-repo="MattCordell/snoyowie-blog"
+        data-repo-id="R_kgDOThmYlA"
+        data-category="General"
+        data-category-id="DIC_kwDOThmYlM4DB-Fc"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-theme="preferred_color_scheme"
+        data-lang="en"
+        crossorigin="anonymous"
+        async>
+</script>
+            </div>
+          </div>
+        
       
     </footer>
   </article>
